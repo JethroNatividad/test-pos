@@ -13,7 +13,9 @@
       "bundleIdentifier": "com.x401unauthorized.testpos",
       "infoPlist": {
         "NSBluetoothAlwaysUsageDescription": "Use this to communicate with the printer.",
-        "UISupportedExternalAccessoryProtocols": ["com.epson.escpos"]
+        "UISupportedExternalAccessoryProtocols": [
+          "com.epson.escpos"
+        ]
       }
     },
     "android": {
@@ -50,7 +52,8 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "react-native-ble-plx"
     ],
     "experiments": {
       "typedRoutes": true
